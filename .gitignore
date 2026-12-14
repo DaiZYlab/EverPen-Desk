@@ -1,0 +1,13 @@
+.DS_Store
+*.app/
+*.dmg
+*.zip
+Session.json
+Downloads/
+*.bin
+*packets*.json
+Recovered-*
+Current-session*
+Source/
+Tests/
+work/
