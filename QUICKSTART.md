@@ -52,3 +52,10 @@ The **Export** menu offers PNG, SVG, and recognized text. Text can also be paste
 - **OneNote missing:** check that its share extension is enabled.
 
 Do not post personal notes or account details in public issue reports.
+
+
+## Developer
+
+Zhiyu Dai (DaiZYlab) · [GitHub profile](https://github.com/DaiZYlab)
+
+In the app, choose **EverPen Desk → About EverPen Desk** to view developer information and the profile link.
