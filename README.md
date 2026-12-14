@@ -2,7 +2,7 @@
 <h1 align="center">EverPen Desk</h1>
 <p align="center">Your handwriting. Your Mac.</p>
 <p align="center">A standalone Bluetooth companion for compatible EverPEN smart pens.</p>
-<p align="center"><a href="https://github.com/DaiZYlab/EverPen-Desk/releases/tag/v0.4.1">Download v0.4.1 preview</a> · <a href="QUICKSTART.md">Getting started</a> · <a href="https://github.com/DaiZYlab/EverPen-Desk/issues">Report an issue</a></p>
+<p align="center"><a href="https://github.com/DaiZYlab/EverPen-Desk/releases/tag/v0.4.2">Download v0.4.2 preview</a> · <a href="QUICKSTART.md">Getting started</a> · <a href="https://github.com/DaiZYlab/EverPen-Desk/issues">Report an issue</a></p>
 
 ## What it does
 
@@ -17,7 +17,7 @@
 
 ## Download and install
 
-Get the **Apple Silicon** ZIP or DMG from [Releases](https://github.com/DaiZYlab/EverPen-Desk/releases/tag/v0.4.1). Open the DMG and drag **EverPen Desk.app** to Applications, or unzip the ZIP and move the app there.
+Get the **Apple Silicon** ZIP or DMG from [Releases](https://github.com/DaiZYlab/EverPen-Desk/releases/tag/v0.4.2). Open the DMG and drag **EverPen Desk.app** to Applications, or unzip the ZIP and move the app there.
 
 **This is an early, ad-hoc-signed preview. It is not Developer ID signed or notarized by Apple.** macOS may block a downloaded copy. Review [Apple's guidance for opening apps safely](https://support.apple.com/en-us/102445) and open only software you trust. There is no installer that changes system security settings.
 
